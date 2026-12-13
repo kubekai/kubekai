@@ -1,10 +1,6 @@
-## Hello mate 👋 
 ## This is CHIA-KAI, TSAI
-
 [![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/kubekai)
 [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:kube1011@gmail.com)
-
-![](https://komarev.com/ghpvc/?username=kubekai&color=blueviolet&style=plastic&abbreviated=true)
 
 ### About me
 
@@ -50,10 +46,4 @@ Currently, I am a master's student at NCHU and a member of the Information Secur
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kubekai&layout=compact&theme=tokyonight" alt="Top Languages"/>
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kubekai/kubekai/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kubekai/kubekai/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/kubekai/kubekai/output/github-contribution-grid-snake.svg">
-</picture>
 
