@@ -11,9 +11,7 @@
 Currently, I am a master's student at NCHU and a member of the Information Security Laboratory.
 
 #### 🌱 Things I am currently working on: 
-- Finish my Computer Engineering Master Degree  
-- Complete the blockchain side project with the team 
-- Exploring quantum mechanics and its applications in computer science and related fields.
+- Currently focusing on embedded software development and Edge AI model performance testing, while continuously building technical knowledge and practical experience in these areas.
    
 ## 👨‍💻 Programming languages and tools:
 
